@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #dfe9f3, #f8f9ff);
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Search Wrapper */
+.search {
+    position: relative;
+    height: 55px;
+}
+
+/* Input Field */
+.search .input {
+    height: 55px;
+    width: 55px;
+    border-radius: 30px;
+    border: none;
+    padding: 0 20px;
+    font-size: 16px;
+    opacity: 0;
+    transition: 
+        width 0.5s ease,
+        opacity 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Button */
+.search .btn {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 55px;
+    width: 55px;
+    border-radius: 50%;
+    border: none;
+    background: #5b7cfa;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 
+        transform 0.5s ease,
+        background 0.3s ease;
+    box-shadow: 0 10px 25px rgba(91,124,250,0.35);
+}
+
+/* Active State */
+.search.active .input {
+    width: 260px;
+    opacity: 1;
+}
+
+.search.active .btn {
+    transform: translateX(205px) rotate(360deg);
+    background: #4a67e8;
+}
+
+/* Focus */
+.input:focus,
+.btn:focus {
+    outline: none;
+}
